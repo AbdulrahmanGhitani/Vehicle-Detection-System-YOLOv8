@@ -1,0 +1,24 @@
+path: data_images\dataset
+train: train/images
+val: val/images
+names:
+  0: ambulance
+  1: army vehicle
+  2: auto rickshaw
+  3: bicycle
+  4: bus
+  5: car
+  6: garbage van
+  7: human hauler
+  8: minibus
+  9: minivan
+  10: motorbike
+  11: pickup
+  12: police car
+  13: rickshaw
+  14: scooter
+  15: taxi
+  16: three wheelers (CNG)
+  17: truck
+  18: van
+  19: wheelbarrow
